@@ -3,7 +3,7 @@ class Solution:
 
         # Method 1 - BFS - 
         # TC - m*n from outer while loop, but the inner for loop gives aditional m+n as in   worst case we can move either in m direction or n direction.  
-        # However, asymptotically, it is m*n. 
+        # However, asymptotically, it is m*n, as the number of time m+n actually happens is less cause of obstacles.
         m=len(maze)
         n=len(maze[0])
 
